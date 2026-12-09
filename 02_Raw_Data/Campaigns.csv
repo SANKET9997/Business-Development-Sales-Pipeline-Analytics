@@ -1,0 +1,31 @@
+CampaignID,CampaignName,Channel,CampaignType,StartDate,EndDate,BudgetINR,CampaignStatus
+CMP001,PartnerNetwork_Apr2025_01,Partner Network,Webinar,2025-04-25,2025-05-18,80100.67,Completed
+CMP002,PartnerNetwork_May2025_02,Partner Network,Social Media,2025-05-23,2025-06-25,225740.4,Completed
+CMP003,EmailMarketing_Mar2025_03,Email Marketing,Lead Generation,2025-03-31,2025-07-04,31704.37,Completed
+CMP004,Organic_Aug2025_04,Organic,Search Advertising,2025-08-12,2025-09-30,30970.59,Completed
+CMP005,EmailMarketing_Jul2025_05,Email Marketing,Brand Awareness,2025-07-23,2025-10-20,126072.04,Completed
+CMP006,LinkedInAds_Oct2025_06,LinkedIn Ads,Social Media,2025-10-12,2025-11-01,120088.24,Completed
+CMP007,LinkedInAds_Oct2025_07,LinkedIn Ads,Webinar,2025-10-12,2025-11-20,47997.31,Completed
+CMP008,MetaAds_Jan2026_08,Meta Ads,Webinar,2026-01-25,2026-02-26,160838.36,Completed
+CMP009,Organic_Feb2025_09,Organic,Lead Generation,2025-02-14,2025-05-03,243951.05,Completed
+CMP010,Organic_Jan2026_10,Organic,Webinar,2026-01-23,2026-02-22,211616.05,Completed
+CMP011,LinkedInAds_Jan2026_11,LinkedIn Ads,Social Media,2026-01-06,2026-04-09,40649.91,Completed
+CMP012,GoogleAds_Aug2025_12,Google Ads,Brand Awareness,2025-08-22,2025-10-18,219958.83,Completed
+CMP013,EmailMarketing_Jan2026_13,Email Marketing,Social Media,2026-01-25,2026-03-21,212674.85,Completed
+CMP014,MetaAds_Jun2025_14,Meta Ads,Brand Awareness,2025-06-16,2025-08-22,175789.41,Completed
+CMP015,PartnerNetwork_Mar2025_15,Partner Network,Brand Awareness,2025-03-15,2025-06-20,145181.47,Completed
+CMP016,EmailMarketing_Sep2025_16,Email Marketing,Retargeting,2025-09-08,2025-10-18,85738.26,Completed
+CMP017,PartnerNetwork_Jul2026_17,Partner Network,Webinar,2026-07-25,2026-09-11,214641.68,Completed
+CMP018,GoogleAds_Feb2025_18,Google Ads,Webinar,2025-02-27,2025-04-17,115262.08,Completed
+CMP019,Organic_Mar2025_19,Organic,Social Media,2025-03-09,2025-04-25,95802.52,Completed
+CMP020,PartnerNetwork_May2026_20,Partner Network,Retargeting,2026-05-27,2026-08-05,57146.11,Completed
+CMP021,PartnerNetwork_May2025_21,Partner Network,Search Advertising,2025-05-23,2025-07-13,146269.89,Completed
+CMP022,EmailMarketing_Mar2026_22,Email Marketing,Webinar,2026-03-15,2026-06-17,74347.17,Completed
+CMP023,EmailMarketing_May2025_23,Email Marketing,Lead Generation,2025-05-22,2025-08-15,195050.99,Completed
+CMP024,PartnerNetwork_Apr2025_24,Partner Network,Brand Awareness,2025-04-23,2025-06-01,203217.86,Completed
+CMP025,GoogleAds_Mar2026_25,Google Ads,Retargeting,2026-03-09,2026-06-13,110864.34,Completed
+CMP026,MetaAds_Apr2026_26,Meta Ads,Search Advertising,2026-04-25,2026-07-21,218675.43,Completed
+CMP027,PartnerNetwork_Jan2025_27,Partner Network,Search Advertising,2025-01-12,2025-02-15,193947.5,Completed
+CMP028,MetaAds_Dec2025_28,Meta Ads,Retargeting,2025-12-15,2026-01-18,60585.49,Completed
+CMP029,Organic_Jan2025_29,Organic,Brand Awareness,2025-01-04,2025-02-26,139228.38,Completed
+CMP030,MetaAds_Apr2025_30,Meta Ads,Social Media,2025-04-19,2025-07-28,139224.15,Completed

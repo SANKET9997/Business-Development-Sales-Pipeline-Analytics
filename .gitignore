@@ -1,0 +1,17 @@
+# Windows temporary files
+Thumbs.db
+desktop.ini
+~$*
+
+# Power BI temporary files
+*.pbix.autosave
+*.pbit.autosave
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Editor settings
+.vscode/
+.DS_Store

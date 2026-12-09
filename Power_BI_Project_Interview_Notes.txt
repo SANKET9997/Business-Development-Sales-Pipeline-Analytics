@@ -1,0 +1,129 @@
+# Business Development & Sales Pipeline Analytics – Interview Notes
+
+## 1. Project Overview
+
+**Project Name:** Business Development & Sales Pipeline Analytics
+
+**Business Context:** NMD Infotech (fictional/synthetic project dataset)
+
+**Tools Used:**
+- Power BI Desktop
+- Power Query
+- DAX
+- Power BI Service
+- Excel / CSV
+
+**Objective:**
+
+To develop an interactive sales analytics solution that helps management monitor lead generation, 
+opportunity conversion, sales performance, revenue, pipeline value, salesperson productivity, 
+and marketing campaign effectiveness.
+
+**Dataset:**
+- Leads: 5,000 records
+- Opportunities: 2,000 records
+- Customers: 1,200 records
+- Sales Executives: 15 records
+- Campaigns: 30 records
+- Activities: 10,000 records
+- Monthly Targets: 360 records
+- Services: 6 records
+
+**Business Questions:**
+1. How many leads are generated?
+2. What percentage of leads become opportunities?
+3. What is the opportunity win rate?
+4. How much revenue has been generated?
+5. What is the current open pipeline value?
+6. Which sales executive performs best?
+7. Which marketing campaign generates the best results?
+8. Are sales targets being achieved?
+9. What is the average sales cycle?
+
+**Important distinction:**
+- Lead Conversion Rate = Converted Leads / Total Leads.
+- Opportunity Win Rate = Won Opportunities / Closed Opportunities (Won + Lost).
+
+
+How did you validate referential integrity in Power BI?
+
+Answer:
+
+"I used Power Query Merge with a Left Anti Join to identify records in the fact table that
+ did not have a matching key in the dimension table. I excluded legitimate blank foreign keys
+ before checking the results. Zero unmatched records confirmed referential integrity."
+
+Concept to remember:
+- Left Anti Join returns rows from the first table that have no matching row in the second table.
+- It is useful for identifying orphan records and invalid foreign keys.
+- It does not modify the original data unless you explicitly transform it.
+
+Why do we validate foreign keys before creating relationships?
+
+Answer: "To identify orphan records and ensure that fact-table references match valid dimension-table keys.
+ This prevents incorrect relationships and unreliable reporting."
+
+What is a dimension or master table?
+
+Answer: A dimension table stores descriptive information about business entities.
+ In our project, Services stores the six service categories offered by the company, 
+while Opportunities stores transactional sales opportunity records.
+
+Question: Why use a foreign key?
+
+Answer: A foreign key connects transactional records to their corresponding master data,
+ enabling consistent filtering and analysis.
+
+Why can a foreign key contain NULL values?
+
+Answer: A foreign key can be nullable when the business process allows an optional relationship.
+ For example, an opportunity may not be associated with a marketing campaign.
+
+Interview note: A Left Anti Join helps identify unmatched foreign keys.
+ Zero rows after excluding legitimate nulls indicates referential integrity is maintained.
+
+Interview note: A primary key must uniquely identify every record and must not contain NULL values.
+
+Interview notes
+Q1. What is referential integrity?
+
+It ensures that foreign-key values in one table refer to valid primary-key values in another table.
+
+Q2. Why did we use Left Anti Join?
+
+To identify records in the first table that have no matching record in the second table.
+
+Q3. What does zero rows indicate?
+
+No unmatched records were found in the validation being performed.
+
+Interview question: What happens if headers are not promoted in Power Query?
+
+Answer: Power Query may treat column names as data, causing incorrect row counts, 
+wrong column names, and potential data-modelling issues.
+
+Interview notes
+Q: Why do we validate primary keys?
+
+Answer: "To ensure each record has a unique identifier. Duplicate or null primary keys can cause incorrect relationships, duplicate counting and unreliable reporting."
+
+Q: What is the difference between distinct count and unique count?
+- Distinct count: Number of different values.
+- Unique count: Number of values that appear exactly once.
+
+### Activities Table – Foreign Key Validation
+
+**OpportunityID validation:**
+- Total activity records: 10,000
+- Populated OpportunityIDs: 4,211
+- Blank OpportunityIDs: 5,789
+- Unmatched populated OpportunityIDs: 0
+
+**Validation technique:** Left Anti Join in Power Query.
+
+**Business understanding:** OpportunityID is an optional foreign key in the Activities table. Some activities are associated with leads before an opportunity is created. 
+Therefore, blank values are allowed. All populated OpportunityIDs were successfully matched with the Opportunities table.
+
+**Interview explanation:** "I used a Left Anti Join in Power Query to identify activity records whose OpportunityIDs did not exist in the Opportunities master table.
+ Before evaluating the result, I excluded legitimate blank OpportunityIDs. The validation returned zero unmatched records, 
+confirming referential integrity for all populated OpportunityIDs."
